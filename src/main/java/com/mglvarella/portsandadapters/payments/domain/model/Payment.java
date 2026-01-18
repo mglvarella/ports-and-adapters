@@ -17,6 +17,7 @@ public class Payment {
     public Payment(Money money) {
         this.id = UUID.randomUUID();
         this.money = money;
+        this.status = PaymentStatus.PENDING;
         this.createdAt = Instant.now();
     }
 

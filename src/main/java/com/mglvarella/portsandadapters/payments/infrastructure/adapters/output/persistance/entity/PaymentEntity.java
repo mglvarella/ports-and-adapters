@@ -1,4 +1,4 @@
-package com.mglvarella.portsandadapters.payments.infraestructure.adapters.output.persistance.entity;
+package com.mglvarella.portsandadapters.payments.infrastructure.adapters.output.persistance.entity;
 
 import com.mglvarella.portsandadapters.payments.domain.model.Money;
 import com.mglvarella.portsandadapters.payments.domain.model.PaymentStatus;
