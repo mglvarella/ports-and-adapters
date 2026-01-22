@@ -1,6 +1,6 @@
 package com.mglvarella.portsandadapters.payments.infrastructure.adapters.input.rest;
 
-import com.mglvarella.portsandadapters.payments.application.ports.input.ProcessPaymentUseCase;
+import com.mglvarella.portsandadapters.payments.application.usecases.ProcessPaymentUseCase;
 import com.mglvarella.portsandadapters.payments.domain.model.Money;
 import com.mglvarella.portsandadapters.payments.domain.model.Payment;
 import com.mglvarella.portsandadapters.payments.infrastructure.adapters.input.dto.PaymentRequestDTO;
