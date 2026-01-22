@@ -1,4 +1,4 @@
-package com.mglvarella.portsandadapters.payments.infrastructure.adapters.output.persistance.gateway.stripe;
+package com.mglvarella.portsandadapters.payments.infrastructure.adapters.output.gateway.stripe;
 
 import com.mglvarella.portsandadapters.payments.application.ports.output.PaymentGatewayPort;
 import com.mglvarella.portsandadapters.payments.domain.model.Payment;

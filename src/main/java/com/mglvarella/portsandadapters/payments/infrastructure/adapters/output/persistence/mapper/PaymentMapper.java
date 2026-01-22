@@ -1,7 +1,7 @@
-package com.mglvarella.portsandadapters.payments.infrastructure.adapters.output.persistance;
+package com.mglvarella.portsandadapters.payments.infrastructure.adapters.output.persistence.mapper;
 
 import com.mglvarella.portsandadapters.payments.domain.model.Payment;
-import com.mglvarella.portsandadapters.payments.infrastructure.adapters.output.persistance.entity.PaymentEntity;
+import com.mglvarella.portsandadapters.payments.infrastructure.adapters.output.persistence.entity.PaymentEntity;
 import org.springframework.stereotype.Component;
 
 @Component

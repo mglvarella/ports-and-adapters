@@ -1,9 +1,10 @@
-package com.mglvarella.portsandadapters.payments.infrastructure.adapters.output.persistance;
+package com.mglvarella.portsandadapters.payments.infrastructure.adapters.output.persistence;
 
 import com.mglvarella.portsandadapters.payments.application.ports.output.PaymentRepositoryPort;
 import com.mglvarella.portsandadapters.payments.domain.model.Payment;
-import com.mglvarella.portsandadapters.payments.infrastructure.adapters.output.persistance.entity.PaymentEntity;
-import com.mglvarella.portsandadapters.payments.infrastructure.adapters.output.persistance.repository.SpringDataJpaRepository;
+import com.mglvarella.portsandadapters.payments.infrastructure.adapters.output.persistence.entity.PaymentEntity;
+import com.mglvarella.portsandadapters.payments.infrastructure.adapters.output.persistence.mapper.PaymentMapper;
+import com.mglvarella.portsandadapters.payments.infrastructure.adapters.output.persistence.repository.SpringDataJpaRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Component;
 
